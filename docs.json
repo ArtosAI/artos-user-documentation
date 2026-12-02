@@ -68,8 +68,7 @@
       {
         "group": "Platform",
         "pages": [
-          "user-roles-and-permissions",
-          "user-groups-and-permissions"
+          "user-roles-and-permissions"
         ]
       },
       {
