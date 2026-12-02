@@ -145,64 +145,62 @@ Groups let you manage several people at once, for example everyone on one projec
   All names, email addresses, and document names in the screenshots on this page are fictional and are used for illustration only. Any resemblance to real people or organizations is coincidental.
 </Info>
 
-<AccordionGroup>
-  <Accordion title="Create a user group" icon="users">
-    <Steps>
-      <Step title="Open Settings">
-        In the bottom left of the Home page, click **Settings**.
-      </Step>
-      <Step title={"Go to Users & permissions"}>
-        In the left menu, click **Users & permissions**. You see the **Users & groups** card with your user list.
-      </Step>
-      <Step title="Create a new group">
-        Under **Groups**, click **New group** and enter a name, for example `DMPK`.
-      </Step>
-      <Step title="Add members">
-        In **Add a user...**, search for a person, select them, and click **Add**. Repeat for each member.
-      </Step>
-    </Steps>
+### Create a user group
 
-    <Frame caption={"Settings > Users & permissions. The Groups section sits below the user list."}>
-      <img
-        src="/images/user-permissions/01-users-and-groups.png"
-        alt={"Settings page with Users & permissions selected, a list of users, and a Groups section with a New group button"}
-      />
-    </Frame>
-  </Accordion>
+<Steps>
+  <Step title="Open Settings">
+    In the bottom left of the Home page, click **Settings**.
+  </Step>
+  <Step title={"Go to Users & permissions"}>
+    In the left menu, click **Users & permissions**. You see the **Users & groups** card with your user list.
+  </Step>
+  <Step title="Create a new group">
+    Under **Groups**, click **New group** and enter a name, for example `DMPK`.
+  </Step>
+  <Step title="Add members">
+    In **Add a user...**, search for a person, select them, and click **Add**. Repeat for each member.
+  </Step>
+</Steps>
 
-  <Accordion title="Give people or groups access to a draft" icon="file-lines">
-    <Steps>
-      <Step title="Open Create Draft">
-        Start a new draft from a template. The **Create Draft** window opens.
-      </Step>
-      <Step title="Open Access">
-        In the **Access** row, click **Select**. The default is everyone with access to the destination folder.
-      </Step>
-      <Step title="Add people or groups">
-        Click **Add a user or group...** and pick a name or a group from the dropdown.
-      </Step>
-      <Step title="Set the permission">
-        Next to each entry, choose **Read**, **Comment**, or **Edit**. Click **Done**.
-      </Step>
-    </Steps>
+<Frame caption={"Settings > Users & permissions. The Groups section sits below the user list."}>
+  <img
+    src="/images/user-permissions/01-users-and-groups.png"
+    alt={"Settings page with Users & permissions selected, a list of users, and a Groups section with a New group button"}
+  />
+</Frame>
 
-    <Frame caption="The Access section of the Create Draft window.">
-      <img
-        src="/images/user-permissions/04-draft-access.png"
-        alt="Create Draft window with the Access section open, a group row with Read, Comment and Edit options, and a user dropdown"
-      />
-    </Frame>
+### Give people or groups access to a draft
 
-    | Permission | What the person can do on this draft |
-    | --- | --- |
-    | **Read** | Open and view the draft. |
-    | **Comment** | View and add comments. |
-    | **Edit** | View, comment, and edit content. |
+<Steps>
+  <Step title="Open Create Draft">
+    Start a new draft from a template. The **Create Draft** window opens.
+  </Step>
+  <Step title="Open Access">
+    In the **Access** row, click **Select**. The default is everyone with access to the destination folder.
+  </Step>
+  <Step title="Add people or groups">
+    Click **Add a user or group...** and pick a name or a group from the dropdown.
+  </Step>
+  <Step title="Set the permission">
+    Next to each entry, choose **Read**, **Comment**, or **Edit**. Click **Done**.
+  </Step>
+</Steps>
 
-    {/* TODO: confirm Read/Comment/Edit definitions with product */}
-  </Accordion>
+<Frame caption="The Access section of the Create Draft window.">
+  <img
+    src="/images/user-permissions/04-draft-access.png"
+    alt="Create Draft window with the Access section open, a group row with Read, Comment and Edit options, and a user dropdown"
+  />
+</Frame>
 
-  <Accordion title="How roles and draft access work together" icon="layer-group">
-    Your **role** sets what someone can do across the platform. **Draft access** sets what they can do on one draft. A person whose role does not allow editing cannot edit a draft, even with **Edit** access.
-  </Accordion>
-</AccordionGroup>
+| Permission | What the person can do on this draft |
+| --- | --- |
+| **Read** | Open and view the draft. |
+| **Comment** | View and add comments. |
+| **Edit** | View, comment, and edit content. |
+
+{/* TODO: confirm Read/Comment/Edit definitions with product */}
+
+### How roles and draft access work together
+
+Your **role** sets what someone can do across the platform. **Draft access** sets what they can do on one draft. A person whose role does not allow editing cannot edit a draft, even with **Edit** access.
