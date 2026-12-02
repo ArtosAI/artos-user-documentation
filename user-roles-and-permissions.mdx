@@ -134,3 +134,103 @@ Owners can change a user's role at any time. Role management lives in **Settings
 <Frame>
   ![Frame 63](/images/Frame-63.png)
 </Frame>
+
+## User Groups and Draft Access
+
+Groups let you manage several people at once, for example everyone on one project. You can then give a person or a whole group access to a draft.
+
+{/* TODO: confirm. The screenshots in this section come from a build whose roles read Admin, User and Viewer. Check the labels against the roles above (Member, Admin, Author, Owner, Internal) before publishing. */}
+
+<Info>
+  All names, email addresses, and document names in the screenshots on this page are fictional and are used for illustration only. Any resemblance to real people or organizations is coincidental.
+</Info>
+
+### Create a user group
+
+<Steps>
+  <Step title="Open Settings">
+    In the bottom left of the Home page, click **Settings**.
+  </Step>
+  <Step title={"Go to Users & permissions"}>
+    In the left menu, click **Users & permissions**. You see the **Users & groups** card with your user list.
+  </Step>
+  <Step title="Create a new group">
+    Under **Groups**, click **New group** and enter a name, for example `DMPK`.
+  </Step>
+  <Step title="Add members">
+    In **Add a user...**, search for a person, select them, and click **Add**. Repeat for each member.
+  </Step>
+</Steps>
+
+<Frame caption={"Settings > Users & permissions. The Groups section sits below the user list."}>
+  <img
+    src="/images/user-permissions/01-users-and-groups.png"
+    alt={"Settings page with Users & permissions selected, a list of users, and a Groups section with a New group button"}
+  />
+</Frame>
+
+### Set a user's role in Settings
+
+<Steps>
+  <Step title="Find the Roles section">
+    On **Users & permissions**, scroll to the bottom of the user list to **Roles**.
+  </Step>
+  <Step title="Click Set role">
+    Next to the person, click **Set role**.
+  </Step>
+  <Step title="Choose a role">
+    Select the user, choose **Admin**, **User**, or **Viewer**, then click **Assign**.
+  </Step>
+</Steps>
+
+{/* TODO: confirm. The role picker in these screenshots shows Admin, User and Viewer, while the roles above are Member, Admin, Author, Owner and Internal. Align the labels with the current product before publishing. */}
+
+<Frame caption="Click Set role next to a person.">
+  <img
+    src="/images/user-permissions/02-set-role-button.png"
+    alt="A user row with the Set role button on the right"
+  />
+</Frame>
+
+<Frame caption="Pick a role, then click Assign.">
+  <img
+    src="/images/user-permissions/03-role-picker.png"
+    alt="Role dialog with Admin, User and Viewer options and an Assign button"
+  />
+</Frame>
+
+### Give people or groups access to a draft
+
+<Steps>
+  <Step title="Open Create Draft">
+    Start a new draft from a template. The **Create Draft** window opens.
+  </Step>
+  <Step title="Open Access">
+    In the **Access** row, click **Select**. The default is everyone with access to the destination folder.
+  </Step>
+  <Step title="Add people or groups">
+    Click **Add a user or group...** and pick a name or a group from the dropdown.
+  </Step>
+  <Step title="Set the permission">
+    Next to each entry, choose **Read**, **Comment**, or **Edit**. Click **Done**.
+  </Step>
+</Steps>
+
+<Frame caption="The Access section of the Create Draft window.">
+  <img
+    src="/images/user-permissions/04-draft-access.png"
+    alt="Create Draft window with the Access section open, a group row with Read, Comment and Edit options, and a user dropdown"
+  />
+</Frame>
+
+| Permission | What the person can do on this draft |
+| --- | --- |
+| **Read** | Open and view the draft. |
+| **Comment** | View and add comments. |
+| **Edit** | View, comment, and edit content. |
+
+{/* TODO: confirm Read/Comment/Edit definitions with product */}
+
+### How roles and draft access work together
+
+Your **role** sets what someone can do across the platform. **Draft access** sets what they can do on one draft. A person whose role does not allow editing cannot edit a draft, even with **Edit** access.
